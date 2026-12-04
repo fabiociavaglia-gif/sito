@@ -136,6 +136,8 @@ body.noscroll{overflow:hidden}
 .chips-l{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .chip-l{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;background:var(--btn);color:var(--btn-ink);text-decoration:none;font-weight:700;font-size:15px}
 .chip-l:hover{background:var(--yel);color:#1a1d21}
+.secnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:1000px;margin:0 auto 24px;padding:0 12px}.secnav .chip-l{min-height:44px;padding:8px 18px}
+@media (any-pointer:coarse){.dd-b{width:44px;height:44px}}
 .altri.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
 @media(max-width:600px){.altri.two{grid-template-columns:1fr}}
 .al.wide{margin-top:28px}
