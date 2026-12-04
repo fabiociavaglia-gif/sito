@@ -102,9 +102,9 @@ body.noscroll{overflow:hidden}
 .altri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .al{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;text-decoration:none}
 .al:hover{border-color:var(--yel)}.al div{flex:1}.al h3{margin:0;font-size:18px}.al p{margin:2px 0 0;color:var(--soft);font-size:15px;line-height:1.4}
-.al .go{flex:none;width:40px;height:40px;border-radius:50%;background:var(--btn);color:var(--btn-ink);display:grid;place-items:center;font-weight:700}
+.al .go{flex:none;min-height:40px;padding:0 18px;border-radius:999px;background:var(--btn);color:var(--btn-ink);display:inline-flex;align-items:center;font-weight:700;font-size:15px}.al:hover .go{background:var(--yel);color:#1a1d21}
 @media(max-width:900px){.altri{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.classi,.altri{grid-template-columns:1fr}.cl{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:16px 18px}.cl .num{margin:0;width:52px;height:52px}.cl .txt{flex:1}.cl .btn{display:none}.cl::after{content:"›";font-size:30px;font-weight:700;line-height:1}}
+@media(max-width:600px){.classi,.altri{grid-template-columns:1fr}.cl{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:16px 18px}.cl .num{margin:0;width:52px;height:52px}.cl .txt{flex:1}.cl .btn{margin:0;align-self:center;min-height:36px;padding:0 14px;font-size:14px}.cl h3{font-size:20px}.al .go{min-height:36px;padding:0 14px;font-size:14px}}
 /* hero: immagine come sfondo, come nel sito originale */
 .hero .pic{background-color:#fff;background-repeat:no-repeat;border:8px solid #fff}
 /* contatti */
