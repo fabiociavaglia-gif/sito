@@ -6,7 +6,7 @@
 :root{color-scheme:light dark;
   --bg:light-dark(#ffffff,#15171a);--ink:light-dark(#1a1d21,#f1f2f4);--soft:light-dark(#4a5058,#b8bdc4);
   --card:light-dark(#f6f7f9,#1f2226);--line:light-dark(#e2e5e9,#30343a);--yel:#ffd21f;--yel-ink:#7a5a00;
-  --btn:light-dark(#1a1d21,#f1f2f4);--btn-ink:light-dark(#ffffff,#15171a);
+  --btn:light-dark(#f1f3f5,#2a2e34);--btn-ink:light-dark(#1a1d21,#f1f2f4);
   --t:#f2c200;--d:#d93636;--r:#1a1d21;--i:#2f9a55}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -157,3 +157,9 @@ body.noscroll{overflow:hidden}
 .menu a.in{background:transparent;box-shadow:inset 0 -3px 0 var(--yel);border-radius:6px}
 .menu a.in:hover{background:var(--yel)}
 @media(max-width:1360px){.dd.cur ul{display:block}.menu a.in{box-shadow:inset 4px 0 0 var(--yel)}}
+
+/* stile A: pulsanti principali gialli, riquadri bianchi con ombra */
+.btn,.chip-l,.gal-nav button{border:1px solid var(--line)}
+.cl .btn,.al .go{background:var(--yel);color:#1a1d21;border-color:var(--yel)}.cl:hover .btn,.al:hover .go,.cl .btn:hover{background:#f2c200;color:#1a1d21}
+.hero{background:linear-gradient(120deg,rgba(255,210,31,.20),var(--card) 60%)}
+.cl,.al,.lc,.card{background:var(--bg);box-shadow:0 8px 24px rgba(26,29,33,.07)}
