@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.profciavaglia.it/sitemap.xml

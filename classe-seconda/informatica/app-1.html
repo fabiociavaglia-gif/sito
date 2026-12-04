@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>*{box-sizing:border-box}:root{--u:max(calc(100vw/900),1.0px)}html,body{margin:0;overflow:hidden;background:transparent;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1a1d21}
+.w{padding:calc(6*var(--u)) calc(10*var(--u)) calc(10*var(--u))}
+h2{font:700 calc(24*var(--u))/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:calc(6*var(--u)) 0 calc(12*var(--u));display:flex;align-items:baseline;gap:calc(10*var(--u))}
+h2 small{font:600 calc(14*var(--u)) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#6b7280}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(18*var(--u));margin-bottom:calc(22*var(--u))}
+.vc{display:flex;flex-direction:column;text-align:left;border:0;background:#f6f7f9;border-radius:calc(18*var(--u));padding:calc(10*var(--u));cursor:pointer;font:inherit;color:inherit}
+.vc:hover,.ec:hover{outline:calc(2*var(--u)) solid #ffd21f}
+.th{position:relative;display:block;border-radius:calc(12*var(--u));overflow:hidden;aspect-ratio:16/9;background:#000}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(48*var(--u));height:calc(48*var(--u));border-radius:50%;background:#ffd21f;color:#fff;font-style:normal;font-size:calc(20*var(--u));display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.vt{font:700 calc(16*var(--u))/1.25 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:calc(8*var(--u)) calc(2*var(--u)) calc(2*var(--u))}
+.vm{font:600 calc(12.5*var(--u)) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#6b7280;margin:0 calc(2*var(--u))}
+.eg2{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(18*var(--u))}
+.ec{display:flex;align-items:flex-start;gap:calc(12*var(--u));text-align:left;border:0;background:#f6f7f9;border-radius:calc(18*var(--u));padding:calc(14*var(--u));cursor:pointer;font:inherit;color:inherit}
+.en{flex:0 0 calc(36*var(--u));height:calc(36*var(--u));border-radius:50%;background:#ffd21f;color:#fff;font:700 calc(18*var(--u)) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;align-items:center;justify-content:center}
+.eb{flex:1;display:flex;flex-direction:column;gap:calc(4*var(--u))}
+.eb b{font:700 calc(16*var(--u))/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.eb span{font:600 calc(13*var(--u))/1.35 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#4b5563}
+.eg{align-self:flex-end;background:#ffd21f;color:#fff;font:800 calc(12.5*var(--u)) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border-radius:999px;padding:calc(6*var(--u)) calc(12*var(--u))}
+.tabs{display:none}
+.ov{position:fixed;inset:0;background:rgba(38,50,74,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:8px}
+.ov.on{display:flex}
+.bx{background:#fff;border-radius:14px;position:relative;width:min(94vw,calc((100vh - 70px)*16/9));padding:8px}
+.bx.t{width:min(94vw,760px);max-height:calc(100vh - 16px);overflow:auto;padding:18px 22px}
+.x{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:2px solid #F6C3A8;background:#fff;font-size:16px;cursor:pointer;z-index:2}
+.fr{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000}
+.fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.bt{font:700 17px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:2px 44px 8px 4px}
+.bx.t h3{font:700 22px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:0 44px 4px 0;color:#1a1d21}
+.bx.t p{margin:4px 0 10px;font-size:16px}
+.bx.t ol{margin:0 0 12px;padding-left:22px;font-size:16px;line-height:1.5}
+.bx.t li{margin:4px 0}
+.cs{background:#f6f7f9;border-radius:10px;padding:10px 12px;font-size:15px}
+.pr{margin-top:12px;border:0;background:#ffd21f;color:#fff;font:800 14px system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border-radius:999px;padding:8px 16px;cursor:pointer}
+@media(max-width:560px){:root{--u:calc(100vw/340*1.5)}
+.w{padding:calc(4*var(--u)) calc(4*var(--u))}
+h2{display:none}
+.tabs{display:flex;gap:calc(6*var(--u));margin-bottom:calc(8*var(--u))}
+.tabs button{flex:1;border:calc(1.5*var(--u)) solid #F6C3A8;background:#fff;color:#1a1d21;border-radius:999px;font:700 calc(13*var(--u)) system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;padding:calc(6*var(--u)) 0;cursor:pointer}
+.tabs button.on{background:#ffd21f;border-color:#ffd21f;color:#fff}
+.vg,.eg2{grid-template-columns:1fr;gap:calc(6*var(--u));margin:0}
+.sec{display:none}.sec.on{display:block}
+.vc{flex-direction:row;align-items:center;gap:calc(8*var(--u));padding:calc(5*var(--u));border-radius:calc(10*var(--u))}
+.th{flex:0 0 calc(64*var(--u));border-radius:calc(6*var(--u))}
+.th i{width:calc(20*var(--u));height:calc(20*var(--u));font-size:calc(9*var(--u))}
+.vt{font-size:calc(12*var(--u));margin:0;flex:1}
+.vm{display:none}
+.ec{align-items:center;padding:calc(7*var(--u)) calc(8*var(--u));border-radius:calc(10*var(--u));gap:calc(8*var(--u))}
+.en{flex-basis:calc(22*var(--u));height:calc(22*var(--u));font-size:calc(12*var(--u))}
+.eb b{font-size:calc(12.5*var(--u))}.eb span{display:none}
+.eg{align-self:center;font-size:calc(10.5*var(--u));padding:calc(4*var(--u)) calc(9*var(--u))}}
+</style><style>/*stile-unico*/</style><style id="cpt">html,body{position:static!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;overscroll-behavior:auto!important;touch-action:auto!important}*{min-width:0;overflow-wrap:break-word}img,video,iframe,svg,canvas{max-width:100%}.ft{flex-wrap:wrap}</style></head><body><div class="w">
+<div class="tabs"><button class="on" onclick="tb(0)">🎬 Video</button><button onclick="tb(1)">🛠️ Esercizi</button></div>
+<div class="sec on" id="s0"><h2>🎬 Video lezioni <small>3 video per imparare Excel</small></h2><div class="vg"><button class="vc" onclick="vp(0)"><span class="th"><img src="https://i.ytimg.com/vi/dEkEfmK25Bs/hqdefault.jpg" alt=""><i>▶</i></span><span class="vt">Excel in 10 minuti: le basi</span><span class="vm">Microsoft ExpertZone Italia · 13 min</span></button><button class="vc" onclick="vp(1)"><span class="th"><img src="https://i.ytimg.com/vi/qvOz3F2Gsjo/hqdefault.jpg" alt=""><i>▶</i></span><span class="vt">Le funzioni SOMMA, MEDIA, MAX e MIN</span><span class="vm">FantasticaMente ING · 21 min</span></button><button class="vc" onclick="vp(2)"><span class="th"><img src="https://i.ytimg.com/vi/50GF0XgmcTU/hqdefault.jpg" alt=""><i>▶</i></span><span class="vt">Creare e modificare un grafico</span><span class="vm">Edoardo Midali · 10 min</span></button></div></div>
+<div class="sec" id="s1"><h2>🛠️ Esercizi in laboratorio <small>da fare al computer, in classe</small></h2><div class="eg2"><button class="ec" onclick="ep(0)"><span class="en">1</span><span class="eb"><b>Lo scontrino della spesa</b><span>Un foglio che calcola da solo il conto della spesa.</span></span><span class="eg">Apri</span></button><button class="ec" onclick="ep(1)"><span class="en">2</span><span class="eb"><b>Le temperature della settimana</b><span>Raccogli dati veri e trasformali in un grafico.</span></span><span class="eg">Apri</span></button><button class="ec" onclick="ep(2)"><span class="en">3</span><span class="eb"><b>Il sondaggio della classe</b><span>Fai una domanda ai compagni e presenta i risultati.</span></span><span class="eg">Apri</span></button></div></div>
+</div>
+<div class="ov" id="ov" onclick="if(event.target===this)cl()"><div class="bx" id="bx"><button class="x" onclick="cl()" aria-label="Chiudi">✕</button><div id="bc"></div></div></div><script>var V=[["dEkEfmK25Bs","Excel in 10 minuti: le basi","Microsoft ExpertZone Italia · 13 min"],["qvOz3F2Gsjo","Le funzioni SOMMA, MEDIA, MAX e MIN","FantasticaMente ING · 21 min"],["50GF0XgmcTU","Creare e modificare un grafico","Edoardo Midali · 10 min"]],E=[["Lo scontrino della spesa","Un foglio che calcola da solo il conto della spesa.",["Scrivi le colonne Prodotto, Quantità, Prezzo unitario, Totale e inserisci almeno 8 prodotti.","Nella colonna Totale scrivi la formula =B2*C2 e trascinala verso il basso.","Sotto la tabella calcola il totale della spesa con =SOMMA(…).","Formatta prezzi e totali in euro (Home › Formato numero › Valuta).","Metti le intestazioni in grassetto con un colore di sfondo e aggiungi i bordi a tutta la tabella."],"Salva come <b>Cognome_Spesa.xlsx<\/b>."],["Le temperature della settimana","Raccogli dati veri e trasformali in un grafico.",["Scrivi le colonne Giorno, Minima, Massima e inserisci i dati di 7 giorni (dal meteo).","Aggiungi la colonna Escursione con la formula Massima − Minima.","Sotto la tabella calcola MEDIA, MAX e MIN delle minime e delle massime.","Crea un grafico a linee con minime e massime.","Aggiungi il titolo del grafico e i titoli degli assi."],"Salva come <b>Cognome_Temperature.xlsx<\/b>."],["Il sondaggio della classe","Fai una domanda ai compagni e presenta i risultati.",["Scegli una domanda, per esempio «Come vieni a scuola?» (a piedi, in bici, in auto, in autobus…).","Scrivi le risposte in colonna A e quanti compagni le hanno date in colonna B.","Calcola il totale con SOMMA e in colonna C la percentuale =B2/totale, in formato Percentuale (blocca la cella del totale con $).","Crea un grafico a torta con il titolo e le etichette in percentuale.","Sotto il grafico scrivi due righe di commento sui risultati."],"Salva come <b>Cognome_Sondaggio.xlsx<\/b>."]],P="Excel",C="#ffd21f",BG="#f6f7f9";
+function small(){return innerHeight<330||innerWidth<561}
+function tb(i){[0,1].forEach(function(j){document.getElementById('s'+j).classList.toggle('on',j===i);document.querySelectorAll('.tabs button')[j].classList.toggle('on',j===i)})}
+function vp(i){var v=V[i];if(small()){window.open('https://www.youtube.com/watch?v='+v[0],'_blank');return}var b=document.getElementById('bx');b.className='bx';document.getElementById('bc').innerHTML='<div class="bt">'+v[1]+'</div><div class="fr"><iframe allow="autoplay; encrypted-media; fullscreen" allowfullscreen src="https://www.youtube-nocookie.com/embed/'+v[0]+'?autoplay=1&rel=0"></iframe></div>';document.getElementById('ov').classList.add('on')}
+function eh(i){var e=E[i];return '<h3>Esercizio '+(i+1)+' · '+e[0]+'</h3><p>'+e[1]+'</p><ol>'+e[2].map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol><div class="cs">📁 <b>Consegna:</b> '+e[3]+'</div>'}
+function page(i,pr){return '<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Esercizio '+(i+1)+' · '+E[i][0]+'</title><style>body{font:17px/1.5 Arial,sans-serif;color:#1a1d21;max-width:720px;margin:24px auto;padding:0 16px}h3{font-size:24px;color:'+C+';margin:0 0 6px}ol{padding-left:22px}li{margin:6px 0}.cs{background:'+BG+';border-radius:10px;padding:10px 12px}.k{font-size:13px;color:#6b7280;margin-bottom:6px}</style></head><body><div class="k">Tecnologia con il Prof. Ciavaglia · Informatica · '+P+'</div>'+eh(i)+(pr?'<scr'+'ipt>window.onload=function(){window.print()}</scr'+'ipt>':'')+'</body></html>'}
+function win(i,pr){var w=window.open('','_blank');if(!w)return;w.document.open();w.document.write(page(i,pr));w.document.close()}
+function ep(i){if(small()){win(i,false);return}var b=document.getElementById('bx');b.className='bx t';document.getElementById('bc').innerHTML=eh(i)+'<button class="pr" onclick="win('+i+',true)">🖨️ Stampa la scheda</button>';document.getElementById('ov').classList.add('on')}
+function cl(){document.getElementById('ov').classList.remove('on');document.getElementById('bc').innerHTML=''}
+</script><script>/*stile-unico*/(function(){function f(){var Y='rgb(255, 210, 31)';document.querySelectorAll('*').forEach(function(e){var c=getComputedStyle(e);if(c.color===Y&&c.backgroundColor!==Y)e.style.color='#1a1d21';else if(c.backgroundColor===Y&&/^rgb\(2[3-5]\d, 2[3-5]\d, 2[3-5]\d\)$/.test(c.color))e.style.color='#1a1d21'})}if(document.readyState!=='loading')f();else addEventListener('DOMContentLoaded',f);addEventListener('load',f)})()</script><script id="uni-js">(function(){function dk(e){var c=getComputedStyle(e).backgroundColor.match(/[\d.]+/g);if(!c||(c.length>3&&+c[3]<.5))return 0;return .299*c[0]+.587*c[1]+.114*c[2]<90}function pill(r){if(dk(r))return r;var q=r.querySelectorAll("a,button,span,div");for(var i=0;i<q.length;i++){var b=q[i].getBoundingClientRect();if(b.width>16&&b.width<320&&b.height>12&&b.height<90&&dk(q[i])&&parseFloat(getComputedStyle(q[i]).borderTopLeftRadius)>=8)return q[i]}return null}var cur=null,own=null,sv="";function off(){if(cur)cur.style.cssText=sv;cur=null;own=null}document.addEventListener("mouseover",function(ev){var c=ev.target.closest&&ev.target.closest("a,button,[role=button],[onclick]");if(c===own)return;off();own=c;if(!c)return;var p=pill(c);if(p){sv=p.style.cssText;p.style.setProperty("background","#ffd21f","important");p.style.setProperty("color","#1a1d21","important");p.style.setProperty("border-color","#ffd21f","important");p.style.setProperty("box-shadow","none","important");cur=p}},true);document.addEventListener("mouseout",function(ev){if(!ev.relatedTarget)off()},true);addEventListener("blur",off)})();</script><script id="cpt-js">(function(){
+if(window.parent===window)return;
+var d=document.documentElement,lastH=0,ov=false,t=0;
+function H(){var b=document.body;if(!b)return 0;var h=Math.ceil(d.getBoundingClientRect().height);var mb=parseFloat(getComputedStyle(b).marginBottom)||0;return h+mb}
+function isOv(){var a=document.body?document.body.getElementsByTagName('*'):[];var W=innerWidth,Hh=Math.min(innerHeight,900);for(var i=0;i<a.length;i++){var e=a[i],cs=getComputedStyle(e),p=cs.position;if(p!=='fixed'&&p!=='absolute')continue;if(cs.display==='none'||cs.visibility==='hidden'||+cs.opacity===0)continue;if(p==='absolute'&&!(parseInt(cs.zIndex,10)>=10))continue;var r=e.getBoundingClientRect();if(r.width>=W*(p==='fixed'?0.6:0.9)&&r.height>=Hh*0.5)return true}return false}
+function send(f){t=0;var h=H(),o=isOv();if(o!==ov){ov=o;parent.postMessage({cpt:1,ov:o},'*')}if(!o&&(f===true||Math.abs(h-lastH)>1)){lastH=h;parent.postMessage({cpt:1,h:h},'*')}}
+function later(){if(!t)t=setTimeout(send,60)}
+function force(){send(true)}addEventListener('load',function(){force();setTimeout(force,300);setTimeout(force,1200);setTimeout(force,3000)});addEventListener('message',function(e){if(e.data&&e.data.cptReq)force()});
+addEventListener('resize',later);
+document.addEventListener('click',function(){setTimeout(send,30);setTimeout(send,350)},true);
+try{new MutationObserver(later).observe(d,{subtree:true,childList:true,attributes:true,characterData:true})}catch(e){}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(send);
+send();
+})();
+</script></body></html><style id="ub">.eg,.pr,.tabs button{background:#1a1d21!important;color:#fff!important;border:2px solid #1a1d21!important;border-radius:999px!important;font-weight:700!important;text-decoration:none!important;box-shadow:none!important}.tabs button.on{background:#ffd21f!important;color:#1a1d21!important;border-color:#ffd21f!important}</style>
