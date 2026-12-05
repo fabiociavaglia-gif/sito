@@ -194,3 +194,5 @@ body.noscroll{overflow:hidden}
 .vbox .vh .lb-x{position:static}
 .hero[style*="#00539C"] .pill,.hero[style*="#6667AB"] .pill{color:#fff}
 .vbox.doc{padding:68px 16px 16px}.vbox.doc .in{height:calc(100vh - 92px)}
+@media(max-width:600px){.hero .pill{white-space:nowrap}}
+:focus-visible{outline:3px solid #1a1d21;outline-offset:2px}
