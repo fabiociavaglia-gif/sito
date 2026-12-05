@@ -33,3 +33,10 @@ document.addEventListener('click',function(e){var a=e.target.closest('[data-yt]'
  vb.classList.add('on');vb.querySelector('.lb-x').focus()}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 })();
+
+(function(){var vw=null,last=null;function close(){if(!vw)return;vw.classList.remove('on');vw.querySelector('.in').innerHTML='';document.body.classList.remove('noscroll');if(last)try{last.focus()}catch(e){}}
+function open(d){if(!vw){vw=document.createElement('div');vw.className='vbox doc';vw.setAttribute('role','dialog');vw.setAttribute('aria-modal','true');vw.innerHTML='<div class="vh"><b class="vt"></b><a class="vx" target="_blank" rel="noopener">Apri a parte ↗</a><button class="lb-x" aria-label="Chiudi">✕</button></div><div class="in"></div>';document.body.appendChild(vw);vw.addEventListener('click',function(ev){if(ev.target===vw||ev.target.closest('.lb-x'))close()});document.addEventListener('keydown',function(ev){if(ev.key==='Escape')close()})}
+last=document.activeElement;vw.classList.toggle('yt',d.k==='yt');vw.setAttribute('aria-label',d.t||'Documento');vw.querySelector('.vt').textContent=d.t||'';vw.querySelector('.vx').href=d.orig;vw.querySelector('.in').innerHTML='<iframe src="'+d.view.replace(/"/g,'&quot;')+'" title="'+(d.t||'Documento').replace(/"/g,'&quot;')+'" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';vw.classList.add('on');document.body.classList.add('noscroll');vw.querySelector('.lb-x').focus()}
+addEventListener('message',function(e){var d=e.data;if(!d||typeof d.view!=='string'||!/^https:\/\/(drive\.google\.com|docs\.google\.com|www\.youtube-nocookie\.com|phet\.colorado\.edu)\//.test(d.view))return;open(d)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="drive.google.com/file/d/"]');if(!a||e.ctrlKey||e.metaKey)return;var m=a.href.match(/file\/d\/([\w-]+)/);if(!m)return;e.preventDefault();open({view:'https://drive.google.com/file/d/'+m[1]+'/preview',orig:a.href,k:'doc',t:a.textContent.trim()})});
+})();
