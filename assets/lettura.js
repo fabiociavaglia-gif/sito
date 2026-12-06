@@ -70,3 +70,5 @@ function upd(){if(!pan)return;pan.querySelectorAll('button.o[data-v]').forEach(f
 function start(){build();prep(document);all();setInterval(function(){document.querySelectorAll('iframe').forEach(hook)},1500)}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+/* Contatore visite anonimo (GoatCounter): niente cookie, nessun dato personale; solo nella finestra principale */
+(function(){try{if(window.top!==window||window.__gc||/^(localhost|127\.)/.test(location.hostname))return;window.__gc=1;var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://profciavaglia.goatcounter.com/count');document.head.appendChild(s)}catch(e){}})();
