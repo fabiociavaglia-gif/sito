@@ -40,3 +40,4 @@ last=document.activeElement;vw.classList.toggle('yt',d.k==='yt');vw.setAttribute
 addEventListener('message',function(e){var d=e.data;if(!d||typeof d.view!=='string'||!/^https:\/\/(drive\.google\.com|docs\.google\.com|www\.youtube-nocookie\.com|phet\.colorado\.edu)\//.test(d.view))return;open(d)});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="drive.google.com/file/d/"]');if(!a||e.ctrlKey||e.metaKey)return;var m=a.href.match(/file\/d\/([\w-]+)/);if(!m)return;e.preventDefault();open({view:'https://drive.google.com/file/d/'+m[1]+'/preview',orig:a.href,k:'doc',t:a.textContent.trim()})});
 })();
+(function(){if(document.querySelector('script[src$="lettura.js"]'))return;var s=document.createElement('script');s.src='/assets/lettura.js';s.defer=true;document.head.appendChild(s)})();

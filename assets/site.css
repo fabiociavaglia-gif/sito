@@ -196,3 +196,9 @@ body.noscroll{overflow:hidden}
 .vbox.doc{padding:68px 16px 16px}.vbox.doc .in{height:calc(100vh - 92px)}
 @media(max-width:600px){.hero .pill{white-space:nowrap}}
 :focus-visible{outline:3px solid #1a1d21;outline-offset:2px}
+/* elenco delle lezioni con link diretto (pagine di classe) */
+.lezlist{max-width:1000px;margin:18px auto 8px;border:1px solid var(--line);border-radius:14px;padding:2px 18px;background:var(--card)}
+.lezlist summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.lezlist ol{columns:2 300px;column-gap:32px;margin:6px 0 16px;padding-left:1.6em}
+.lezlist li{break-inside:avoid;margin:3px 0}
+.lezlist a{text-decoration:none}.lezlist a:hover,.lezlist a:focus-visible{text-decoration:underline}
