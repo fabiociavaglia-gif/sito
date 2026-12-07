@@ -26,7 +26,7 @@ a{color:inherit}
 .menu a{display:block;white-space:nowrap;padding:10px 12px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}
 .menu a:hover,.menu a[aria-current]{background:var(--yel);color:#1a1d21}
 .burger{display:none;margin-left:auto;width:44px;height:44px;border:0;border-radius:12px;background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
-@media(max-width:1360px){
+@media(max-width:1023px){
   .burger{display:block}
   .menu{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}
   .menu.open{display:flex}
@@ -68,8 +68,8 @@ a{color:inherit}
 .dd-b{width:28px;height:36px;border:0;background:transparent;color:var(--ink);cursor:pointer;font-size:14px;border-radius:8px;margin-left:-6px}
 .dd ul{display:none;position:absolute;top:100%;left:0;min-width:220px;list-style:none;margin:0;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.12)}
 .dd ul a{border-radius:10px}
-@media(min-width:1361px){.dd:hover ul,.dd:focus-within ul,.dd.open ul{display:block}}
-@media(max-width:1360px){
+@media(min-width:1024px){.dd:hover ul,.dd:focus-within ul,.dd.open ul{display:block}}
+@media(max-width:1023px){
   .top nav{position:absolute;left:0;right:0;top:64px;margin:0}
   .menu{max-height:calc(100dvh - 64px);overflow:auto}
   .dd{flex-wrap:wrap}
@@ -92,7 +92,7 @@ body.noscroll{overflow:hidden}
 :root{color-scheme:light}
 
 .top .wrap{max-width:1440px}
-@media(min-width:1361px){.menu a{padding:10px 11px}}
+@media(min-width:1024px){.menu a{padding:10px 11px}}
 /* home */
 .classi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .cl{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:6px;text-decoration:none;transition:transform .15s,box-shadow .15s}
@@ -156,7 +156,7 @@ body.noscroll{overflow:hidden}
 /* voce di menu: in giallo pieno solo la pagina attuale; la sezione che la contiene è sottolineata */
 .menu a.in{background:transparent;box-shadow:inset 0 -3px 0 var(--yel);border-radius:6px}
 .menu a.in:hover{background:var(--yel)}
-@media(max-width:1360px){.dd.cur ul{display:block}.menu a.in{box-shadow:inset 4px 0 0 var(--yel)}}
+@media(max-width:1023px){.dd.cur ul{display:block}.menu a.in{box-shadow:inset 4px 0 0 var(--yel)}}
 
 /* stile A: pulsanti principali gialli, riquadri bianchi con ombra */
 .btn,.chip-l,.gal-nav button{border:1px solid var(--line)}
@@ -204,3 +204,4 @@ body.noscroll{overflow:hidden}
 .lezlist a{text-decoration:none}.lezlist a:hover,.lezlist a:focus-visible{text-decoration:underline}
 .lezlist{border:0;background:none;padding:0 4px;margin-top:10px}
 .lezlist summary{font-weight:600;font-size:15px;color:var(--soft);min-height:40px}
+@media(min-width:1024px) and (max-width:1360px){.top .brand{font-size:0;gap:0}.menu{gap:2px}.menu a{padding:10px 8px;font-size:14.5px}}
