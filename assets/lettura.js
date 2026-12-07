@@ -32,7 +32,8 @@ function prep(doc){
   }
   mark(doc);apply(doc);
 }
-function hook(f){if(f.__pcH)return;f.__pcH=1;f.addEventListener('load',function(){try{prep(f.contentDocument)}catch(e){}});try{if(f.contentDocument&&f.contentDocument.readyState!=='uninitialized')prep(f.contentDocument)}catch(e){}}
+function ttl(f){try{if(f.getAttribute('title'))return;var src=f.getAttribute('src')||'',yt=/youtube/.test(src),h1=yt&&f.ownerDocument.querySelector('h1'),t=h1?(h1.textContent||'').trim():'',e=f;for(var k=0;k<5&&e&&!t;k++){e=e.parentElement;var h=e&&e.querySelector('h2,h3,h4');if(h)t=(h.textContent||'').trim()}f.setAttribute('title',(yt?'Video':'Contenuto')+(t?': '+t.slice(0,80):yt?' della lezione':''))}catch(e){}}
+function hook(f){ttl(f);if(f.__pcH)return;f.__pcH=1;f.addEventListener('load',function(){try{prep(f.contentDocument)}catch(e){}});try{if(f.contentDocument&&f.contentDocument.readyState!=='uninitialized')prep(f.contentDocument)}catch(e){}}
 function all(){docs=docs.filter(function(d){try{return d.defaultView&&d.documentElement}catch(e){return false}});docs.forEach(apply);
   document.documentElement.style.zoom=S.z?(S.z===1?'1.15':'1.3'):'';upd()}
 /* pulsante e pannello */
