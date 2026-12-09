@@ -14,7 +14,9 @@ var CSS=
 'html.pc-lf-sp body{letter-spacing:.035em!important;word-spacing:.12em!important}'+
 'html.pc-lf-sp body :is(p,li,dd,dt,td,th,blockquote,figcaption,label,.it,.tx,.lead,.fb,.msg){line-height:1.85!important}'+
 'html.pc-lf-sp body :is(h1,h2,h3,h4){line-height:1.3!important}'+
-'html.pc-lf-sp body :is(p,li){margin-bottom:.6em}';
+'html.pc-lf-sp body :is(p,li){margin-bottom:.6em}'+
+'@media(min-width:560px) and (max-width:900px){.ord.ord,.mt.mt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}'+
+'@media(max-width:559px){.ord.ord>div:last-child{order:-1}}';
 var LIVE='.fb,.fbk,.msg,#fb,#pyf,.score';
 function mark(root){try{root.querySelectorAll(LIVE).forEach(function(el){if(!el.hasAttribute('aria-live')){el.setAttribute('aria-live','polite');el.setAttribute('role','status')}})}catch(e){}}
 var docs=[];
